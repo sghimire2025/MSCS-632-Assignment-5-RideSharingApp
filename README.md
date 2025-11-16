@@ -1,8 +1,8 @@
 # Assignment 5: Developing a Class-Based Ride Sharing System
 
-Course: MSCS-632 – Advanced Programming Languages  
-Assignment: 5 – Developing a Class-Based Ride Sharing System
-Student : Suresh Ghimire
+- Course: MSCS-632 – Advanced Programming Languages  
+- Assignment: 5 – Developing a Class-Based Ride Sharing System
+- Student : Suresh Ghimire
 
 This project implements a simple Ride Sharing System in two different languages:
 
